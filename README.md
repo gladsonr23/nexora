@@ -56,9 +56,17 @@ Use Node.js 24 or newer.
    cp .env.example .env
    ```
 
-2. Add the provider keys you need to `.env`. For example, Gemini-backed answers and embeddings need `GEMINI_API_KEY`. OCR and authentication settings are documented in [nexora-api/.env.example](nexora-api/.env.example). Keep secret keys on the API server.
+2. In the first terminal, install the API dependencies and create its environment file.
 
-3. Start the API.
+   \`\`\`sh
+   cd nexora-api
+   npm install
+   cp .env.example .env
+   \`\`\`
+
+3. Add the provider keys you need to `.env`. For example, Gemini-backed answers and embeddings need `GEMINI_API_KEY`. OCR and authentication settings are documented in [nexora-api/.env.example](nexora-api/.env.example). Keep secret keys on the API server.
+
+4. Start the API.
 
    ```sh
    npm start
@@ -71,7 +79,7 @@ Use Node.js 24 or newer.
    python -m http.server 4173 --directory dist
    ```
 
-5. Open [http://localhost:4173](http://localhost:4173). The local frontend uses the API at `http://localhost:4000`.
+6. Open [http://localhost:4173](http://localhost:4173). The local frontend uses the API at `http://localhost:4000`.
 
 ## Deployment
 
