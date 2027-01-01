@@ -47,24 +47,22 @@ The public demo opens in a sample workspace and does not require sign-in. Sample
 
 Use Node.js 24 or newer.
 
-1. Clone the repository and install the API dependencies.
+1. Clone the repository and enter its root directory.
 
    ```sh
    git clone https://github.com/gladsonr23/nexora.git
-   cd nexora/nexora-api
-   npm install
-   cp .env.example .env
+   cd nexora
    ```
 
 2. In the first terminal, install the API dependencies and create its environment file.
 
-   \`\`\`sh
+   ```sh
    cd nexora-api
    npm install
    cp .env.example .env
-   \`\`\`
+   ```
 
-3. Add the provider keys you need to `.env`. For example, Gemini-backed answers and embeddings need `GEMINI_API_KEY`. OCR and authentication settings are documented in [nexora-api/.env.example](nexora-api/.env.example). Keep secret keys on the API server.
+3. Add the provider keys you need to `.env`. Gemini-backed answers and embeddings need `GEMINI_API_KEY`. OCR and authentication settings are documented in [nexora-api/.env.example](nexora-api/.env.example). Keep secret keys on the API server.
 
 4. Start the API.
 
@@ -72,10 +70,9 @@ Use Node.js 24 or newer.
    npm start
    ```
 
-4. In a second terminal, serve the frontend from the repository root.
+5. In a second terminal opened at the repository root, serve the frontend.
 
    ```sh
-   cd nexora
    python -m http.server 4173 --directory dist
    ```
 
